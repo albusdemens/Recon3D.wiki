@@ -4,4 +4,4 @@ From the images collected at different sample rotation angles $\\omega$, and at 
 1. A 3D reconstruction of the shape of the grain investigated using DFXRM
 2. A 3D map showing how crystal orientations and strain are distributed in the sample
 
-How to contribute to the project
+How to contribute to the project $\sum_{i=1}^n X_i$
