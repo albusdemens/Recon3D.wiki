@@ -2,7 +2,7 @@ With DFXRM, data are collected in the European Data Format (EDF), first introduc
 
 Below the commands to load EDF files in different languages (MATLAB, python, R) are presented.
 
-# Using [RStudio](https://www.rstudio.com/):
+### Using [RStudio](https://www.rstudio.com/):
 
 `> install.packages("devtools")`
 
