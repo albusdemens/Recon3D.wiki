@@ -14,6 +14,8 @@ Steps to build on the existing code (on the lines of [this](https://2buntu.com/a
 
 `git remote show origin`
 
+`git remote show origin upstream`
+
 6. When you edit a file, you can see the changes using `git status` and then send them to your GitHub repository using 
 
 `git commit -m "YOUR COMMENTS"`
