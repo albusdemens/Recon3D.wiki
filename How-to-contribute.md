@@ -1,6 +1,8 @@
 Steps to build on the existing code (on the lines of [this](https://2buntu.com/articles/1459/keeping-your-forked-repo-synced-with-the-upstream-source/) post): 
+
 1. [Fork](https://help.github.com/articles/fork-a-repo/) an up-to-date repository 
-2. Clone the forked repo to your local machine using
+
+2. `Clone` the forked repo to your local machine using
 
 `git clone https://github.com/YOUR_NAME/Recon3D.git`
 
@@ -33,3 +35,5 @@ Steps to build on the existing code (on the lines of [this](https://2buntu.com/a
 `git commit` 
 
 8. Enjoy!
+
+Once you're happy with your work and you think it should be included in the master version of the program, you can create a `pull` request at the GitHub profile you used as upstream, as explained [here](https://guides.github.com/introduction/flow/). 
