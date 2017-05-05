@@ -1,7 +1,29 @@
-To contribute to the project, please follow these steps:
-1. Ask the current contributor for access to the project
-2. [Clone](https://help.github.com/articles/cloning-a-repository/) the project
-3. Connect your local repository with your project clone on GitHub using the following commands:
+Steps to build on the existing code (on the lines of [this](https://2buntu.com/articles/1459/keeping-your-forked-repo-synced-with-the-upstream-source/) post): 
+1. [Fork](https://help.github.com/articles/fork-a-repo/) an up-to-date repository 
+2. Clone the forked repo to your local machine using
+
+`git clone https://github.com/YOUR_NAME/Recon3D.git`
+
+3. `cd Recon3D`
+
+4. Add your repo (the one you forked) as `upstream` 
+
 `git remote add upstream https://github.com/YOUR_USER_NAME/Recon3D.git`
-It is a good practice to avoid working on the main code directly and to use branches instead, as explained [here](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches). 
-4. Enjoy!
+
+5. Check if everything is OK
+
+`git remote show origin`
+
+6. When you edit a file, you can see the changes using `git status` and then send them to your GitHub repository using 
+
+`git commit -m "YOUR COMMENTS"`
+`git push` 
+
+7. In case you want to update your code, including changes from the upstream folder you forked, the commands are
+
+`git fetch upstream`
+`git rebase upstream/master`
+`git status`
+`git commit` 
+
+8. Enjoy!
