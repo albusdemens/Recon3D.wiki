@@ -17,13 +17,17 @@ Steps to build on the existing code (on the lines of [this](https://2buntu.com/a
 6. When you edit a file, you can see the changes using `git status` and then send them to your GitHub repository using 
 
 `git commit -m "YOUR COMMENTS"`
+
 `git push` 
 
 7. In case you want to update your code, including changes from the upstream folder you forked, the commands are
 
 `git fetch upstream`
+
 `git rebase upstream/master`
+
 `git status`
+
 `git commit` 
 
 8. Enjoy!
