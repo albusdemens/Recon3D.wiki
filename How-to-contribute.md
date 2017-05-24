@@ -10,7 +10,7 @@ Steps to build on the existing code (on the lines of [this](https://2buntu.com/a
 
 4. Add your repo (the one you forked) as `upstream` 
 
-`git remote add upstream https://github.com/YOUR_USER_NAME/Recon3D.git`
+`git remote add upstream https://github.com/ORIGINAL_USER_NAME/Recon3D.git`
 
 5. Check if everything is OK
 
