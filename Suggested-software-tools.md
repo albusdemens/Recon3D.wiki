@@ -1,2 +1,2 @@
-Recon3D is written entirely in Python and is designed to run on the Panda server. This is some software that could help you with the software development:
-* [GitHub with MathJax](https://chrome.google.com/webstore/detail/github-with-mathjax/ioemnmodlmafdkllaclgeombjnmnbima), a handy extension for Chrome to render equations include in Markdown. In other words:  [here](https://github.com/albusdemens/Recon3D/wiki/Welcome-to-Recon3D!) should see Latex-like Greek words :joy:
+Recon3D is written mostly in Python and is designed to run on the Panda2 HPC machine. This is some software that could help you with the software development:
+* [GitHub with MathJax](https://chrome.google.com/webstore/detail/github-with-mathjax/ioemnmodlmafdkllaclgeombjnmnbima), a handy extension for Chrome to render equations include in Markdown. In other words:  [here](https://github.com/albusdemens/Recon3D) should see Latex-like Greek characters :joy:
